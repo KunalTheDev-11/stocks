@@ -3,30 +3,30 @@
         "ticker": "AAPL",
         "price": 345.87,
         "change_percent": -0.1,
-        "last_updated": "2026-12-06 04:25:29 UTC"
+        "last_updated": "2026-12-06 14:45:33 UTC"
     },
     {
         "ticker": "MSFT",
         "price": 450.0,
         "change_percent": -3.67,
-        "last_updated": "2026-12-06 04:25:29 UTC"
+        "last_updated": "2026-12-06 14:45:33 UTC"
     },
     {
         "ticker": "GOOGL",
         "price": 285.39,
         "change_percent": -2.03,
-        "last_updated": "2026-12-06 04:25:29 UTC"
+        "last_updated": "2026-12-06 14:45:33 UTC"
     },
     {
         "ticker": "RELIANCE",
         "price": 1341.6,
         "change_percent": 0.44,
-        "last_updated": "2026-12-06 04:25:29 UTC"
+        "last_updated": "2026-12-06 14:45:33 UTC"
     },
     {
         "ticker": "TCS",
         "price": 2546.0,
         "change_percent": 1.84,
-        "last_updated": "2026-12-06 04:25:30 UTC"
+        "last_updated": "2026-12-06 14:45:34 UTC"
     }
 ]
